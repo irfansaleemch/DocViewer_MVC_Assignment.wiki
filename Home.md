@@ -52,5 +52,6 @@ Following are the main files, which have code implementation for document’s co
   * It also set labels for current page and total page count.
 2. GetDocContent
   * GetDocContent action called asynchronously and load next/previous page of the document.
+
 “DocUtilty.cs” is the main file having logic/code to read document from given path (in configuration file) and generates its HTML and then pass it to view so file can be rendered in document viewer pane.
 This file is located under “App_Start” folder.
