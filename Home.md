@@ -43,8 +43,11 @@ Trial version will show maximum fifteen documents (or one document fifteen times
 ### Implementation/Code
 By using GroupDocs.Viewer API users are able to convert document in both HTML and image. User can also apply transformations on outputs like page reordering, page rotation and watermark implementation.
 But in this POC we have only converted word document to HTML.
+
 Following are the main files, which have code implementation for document’s conversion to HTML.
+
 “Index.cshtml” is the file present under “Home” folder in “Views” folder which contains the html and jQuery code required for document view and page navigation.
+
 “HomeController.cs” is the controller file present under “Controllers” folder. It contains following two actions which are responsible to view document.
 
 1. Index 
