@@ -29,7 +29,7 @@ Following are the steps for application configuration.
   * Download “GroupDocs.Viewer.dll” from http://groupdocs.com/Community/files/8/.net-libraries/groupdocs_viewer_for_.net/entry11018.aspx
   * Right click on references and click “Add Reference”. 
   * Then click on Browse in left panel of “Reference Manager – AssignmentDocViewer” window.
-  * Then click on Browse button and choose “GroupDocs.Viewer.dll” file from Reference folder (will be available in unzipped directory).
+  * Then click on Browse button and choose “GroupDocs.Viewer.dll” file from directory where you have downloaded DLL file.
   * Check attached image named “How to add reference.PNG” with source code for more clarification.
 * Open Web.config file and navigate to <appSettings> section. 
   * Replace the value of key “directoryPath” with path of directory according to your PC (this is the path of that directory which contains document).
